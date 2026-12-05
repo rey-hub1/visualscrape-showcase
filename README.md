@@ -1,12 +1,14 @@
 # VisualScrape Search
 
-Ekstensi Chrome untuk mencari foto atau video stok di beberapa situs sekaligus dan mengelompokkan hasil pencarian dalam satu grup tab. Gambar di bawah memperlihatkan pratinjau hasil pencarian.
+Ekstensi Chrome untuk mencari foto atau video stok di beberapa situs dan mengelompokkan tab hasil pencariannya. Pilih jenis media, orientasi, dan kata kunci di popup.
 
-Halaman GitHub ini mendokumentasikan proyek melalui deskripsi dan screenshot.
+## Memasang
 
-## Teknologi
+1. Buka `chrome://extensions` di Chrome.
+2. Aktifkan **Developer mode**, lalu klik **Load unpacked**.
+3. Pilih folder `extension` dari repositori ini.
 
-JavaScript, Chrome Extensions, CSS
+Ekstensi meminta izin `tabs` dan `tabGroups` untuk membuka dan mengelompokkan hasil. Kueri dikirim ke situs pencarian saat tabnya dibuka.
 
 ## Tampilan
 

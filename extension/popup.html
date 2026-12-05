@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VisualScrape</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>VisualScrape</h1>
+    <p class="subtitle">Quick stock search across platforms</p>
+    
+    <form id="searchForm">
+      <div class="input-group">
+        <input type="text" id="keyword" placeholder="Enter keyword (e.g., nature, city)" required autocomplete="off">
+      </div>
+
+      <div class="toggle-group">
+        <label class="toggle">
+          <input type="radio" name="type" value="photo" checked>
+          <span class="btn">Photo</span>
+        </label>
+        <label class="toggle">
+          <input type="radio" name="type" value="video">
+          <span class="btn">Video</span>
+        </label>
+      </div>
+
+      <div class="toggle-group">
+        <label class="toggle">
+          <input type="radio" name="orientation" value="horizontal" checked>
+          <span class="btn">Horizontal</span>
+        </label>
+        <label class="toggle">
+          <input type="radio" name="orientation" value="vertical">
+          <span class="btn">Vertical</span>
+        </label>
+      </div>
+
+      <p id="siteList" class="site-list"></p>
+
+      <button type="submit" class="submit-btn">Search & Group Tabs</button>
+    </form>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

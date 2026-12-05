@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "VisualScrape Search",
+  "version": "1.0",
+  "description": "Multi-site stock photo and video search with automatic Tab Grouping.",
+  "permissions": [
+    "tabs",
+    "tabGroups"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Search Stock Media"
+  }
+}
